@@ -3,3 +3,5 @@
 
 [Rule]
 # DOMAIN,example.com,DIRECT
+DOMAIN-SUFFIX,folo.is,PROXY
+DOMAIN-SUFFIX,2libra.com,PROXY
