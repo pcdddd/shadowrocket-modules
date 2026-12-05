@@ -1,0 +1,5 @@
+#!name=自定义分流
+#!desc=通过 URL 更新的 Shadowrocket 模块
+
+[Rule]
+# DOMAIN,example.com,DIRECT
