@@ -2,7 +2,12 @@
 #!desc=通过 URL 更新的 Shadowrocket 模块
 
 [Rule]
-DOMAIN-SUFFIX,imgur.com,duckduck
 # DOMAIN,example.com,DIRECT
 DOMAIN-SUFFIX,folo.is,PROXY
 DOMAIN-SUFFIX,2libra.com,PROXY
+
+[URL Rewrite]
+^https?://i\.imgur\.com/([A-Za-z0-9]+\.(?i:jpe?g|png|gif|webp|avif))(?:\?.*)?$ https://external-content.duckduckgo.com/iu/?u=https://i.imgur.com/$1&f=1 302
+
+[MITM]
+hostname = %APPEND% i.imgur.com
