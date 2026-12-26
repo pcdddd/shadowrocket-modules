@@ -2,6 +2,7 @@
 #!desc=通过 URL 更新的 Shadowrocket 模块
 
 [Rule]
+DOMAIN-SUFFIX,imgur.com,duckduck
 # DOMAIN,example.com,DIRECT
 DOMAIN-SUFFIX,folo.is,PROXY
 DOMAIN-SUFFIX,2libra.com,PROXY
